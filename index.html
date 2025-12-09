@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>分数可视化演示：蛋糕分割</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <h1>分数概念可视化：蛋糕分割</h1>
+      <p class="subtitle">将完整蛋糕均分为五等份，演示从 <span class="math-inline">5/5</span> 到 <span class="math-inline">3/5</span> 的变化</p>
+    </header>
+
+    <main class="main">
+      <section class="stage" aria-label="蛋糕分割演示区域">
+        <canvas id="cakeCanvas" width="800" height="500"></canvas>
+        <div class="fraction" aria-live="polite" aria-atomic="true">
+          <div class="frac">
+            <span class="num" id="num">5</span>
+            <span class="line"></span>
+            <span class="den" id="den">5</span>
+          </div>
+        </div>
+        <div class="fraction taken" aria-live="polite" aria-atomic="true">
+          <div class="label">已分走</div>
+          <div class="frac">
+            <span class="num" id="takenNum">0</span>
+            <span class="line"></span>
+            <span class="den" id="takenDen">5</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="控制面板">
+        <button id="startBtn" class="btn primary">开始</button>
+        <button id="pauseBtn" class="btn">暂停</button>
+        <button id="resetBtn" class="btn">重置</button>
+      </section>
+
+      <section class="hints" aria-label="步骤说明">
+        <div id="hint">准备就绪：完整的蛋糕，状态 5/5</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>西大关小学</small>
+    </footer>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
